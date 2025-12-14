@@ -1,0 +1,326 @@
+image,trocr,tesseract_ocr,pred_our_model,yolo_mgpstr,real
+/content/tester/2025_rain.png,2025,,2025,,2025
+/content/tester/2025_snow.png,2025,,2025,025,2025
+/content/tester/20_rain.png,20,225,20,,20
+/content/tester/20_snow.png,20,2025,20,,20
+/content/tester/CANTEEN (2)_rain.png,CANTEEN,,CANTEEN,canteen,CANTEEN
+/content/tester/CANTEEN (2)_snow.png,CANTEEN,,CANTEEN,canteen,CANTEEN
+/content/tester/PLEASE (2)_rain.png,PLEASE,,PLEASE,please,PLEASE
+/content/tester/PLEASE (2)_snow.png,PLEASE,,PLEASE,please,PLEASE
+/content/tester/a 10_rain.png,A10,,A10,,A10
+/content/tester/a 10_snow.png,A10,,A10,a10,A10
+/content/tester/ambulance_rain.png,AMBULANCE,,AMBULANCE,ambulance,AMBULANCE
+/content/tester/ambulance_snow.png,AMBULANCE,,AMBULANCE,ambulance,AMBULANCE
+/content/tester/amul_rain.png,Avenue,,Avenue,11,Amul
+/content/tester/amul_snow.png,Acom,,Acom,amul,Amul
+/content/tester/an_rain.png,am,,am,an,an
+/content/tester/an_snow.png,an,,an,,an
+/content/tester/and_rain.png,AND,‘AND,AND,a,AND
+/content/tester/and_snow.png,AND,,AND,and,AND
+/content/tester/anjana_rain.png,ANJANA,,ANNUAL,anjana,ANNUAL
+/content/tester/anjana_snow.png,ANDANA,,ANDANA,anjana,ANDANA
+/content/tester/area (2)_rain.png,AREA,AREA,AREA,area,AREA
+/content/tester/area (2)_snow.png,AREA,AREA,AREA,area,AREA
+/content/tester/area_rain.png,Area,,Area,,Area
+/content/tester/area_snow.png,Area,,Area,area,Area
+/content/tester/at_rain.png,A,,A,,AT
+/content/tester/at_snow.png,AT,,AT,at,AT
+/content/tester/awareness_rain.png,Awareness,Awareness,Awareness,awareness,Awareness
+/content/tester/awareness_snow.png,Awareness,Awareness,Awareness,awareness,Awareness
+/content/tester/bake_rain.png,BAKE,,BAKE,bake,BAKE
+/content/tester/bake_snow.png,BAKE,,BAKE,bake,BAKE
+/content/tester/beas_rain.png,BEAS,,BEAS,beas,BEAS
+/content/tester/beas_snow.png,BEAS,,BEAS,beas,BEAS
+/content/tester/beyond_rain.png,BEYOND,,BEYOND,beyond,BEYOND
+/content/tester/beyond_snow.png,BEYOND,BEYOND,BEYOND,beyond,BEYOND
+/content/tester/bistro_rain.png,BISTRO,,BISTRO,bistro,BISTRO
+/content/tester/bistro_snow.png,BISTRO,,BISTRO,bistro,BISTRO
+/content/tester/block_rain.png,BLOCK,,BLOCK,bloc,BLOCK
+/content/tester/block_snow.png,BLOCK,BLOCK:,BLOCK,lock,BLOCK
+/content/tester/blow_rain.png,WASKOW,"a
+
+“to Oe a ee So ar ee ee
+
+
+
+ary ee att re ns ee Rit ean FS. ae oe shady",WAITOW,blow,BLOW
+/content/tester/blow_snow.png,MORTER,,MORTER,,BLOW
+/content/tester/bus (2)_rain.png,BUS,BUS,BUS,bus,BUS
+/content/tester/bus (2)_snow.png,BUS,,BUS,bus,BUS
+/content/tester/bus_rain.png,BUS,,BUS,5,BUS
+/content/tester/bus_snow.png,BUS,,BUS,bus,BUS
+/content/tester/by_rain.png,BY,BY,BY,id,BY
+/content/tester/by_snow.png,BY,,BY,,BY
+/content/tester/cafe_rain.png,CAFE,,CAFE,ca,CAFE
+/content/tester/cafe_snow.png,CAFE,,CAFE,cafe,CAFE
+/content/tester/call_rain.png,CALL,,CALL,,CALL
+/content/tester/call_snow.png,CALL,CALL,CALL,call,CALL
+/content/tester/campus (2)_rain.png,CAMPUS,CAMPUS,CAMPUS,campus,CAMPUS
+/content/tester/campus (2)_snow.png,CAMPUS,CAMPUS,CAMPUS,campus,CAMPUS
+/content/tester/campus_rain.png,CAMPUS,,CAMPUS,campus,CAMPUS
+/content/tester/campus_snow.png,CAMPUS,7S,CAMPUS,campus,CAMPUS
+/content/tester/can_rain.png,CAN,,CAN,an,CAN
+/content/tester/can_snow.png,CAN,,CAN,can,CAN
+/content/tester/canteen (3)_rain.png,CANTEEN,,CANTEEN,canteen,CANTEEN
+/content/tester/canteen (3)_snow.png,CANTEEN,CANTER,CANTEEN,canteen,CANTEEN
+/content/tester/canteen (4)_rain.png,CANTEEN,CANTEEN,CANTEEN,anteen,CANTEEN
+/content/tester/canteen (4)_snow.png,CANTEEN,CANTEEN,CANTEEN,canteen,CANTEEN
+/content/tester/canteen_rain.png,CANTEEN,,CANTEEN,cantee,CANTEEN
+/content/tester/canteen_snow.png,CANTEEN,,CANTEEN,cantee,CANTEEN
+/content/tester/celebrate_rain.png,CELEGRATE,,CELEBRATE,celebrat,CELEBRATE
+/content/tester/celebrate_snow.png,CELEBRATE,,CELEBRATE,celebrate,CELEBRATE
+/content/tester/coca-cola_rain.png,6,,6,oca,cocacola
+/content/tester/coca-cola_snow.png,CecarGolf,,Cecile,i,cocacola
+/content/tester/company_rain.png,COMPANY,,COMPANY,company,COMPANY
+/content/tester/company_snow.png,COMPANY,,COMPANY,company,COMPANY
+/content/tester/dangerous_rain.png,DANGEROUS,,DANGEROUS,angerous,DANGEROUS
+/content/tester/dangerous_snow.png,DANGEROUS,,DANGEROUS,dangerous,DANGEROUS
+/content/tester/dinesh_rain.png,DINESH,DINE SH,DINESH,dinesh,DINESH
+/content/tester/dinesh_snow.png,DINESH,DINESH,DINESH,dinesh,DINESH
+/content/tester/dipper_rain.png,DIPPER,,DIPPER,ippe,DIPPER
+/content/tester/dipper_snow.png,DIPPER,,DIPPER,ipper,DIPPER
+/content/tester/do not_rain.png,DONOT,DO NOT,DOLLARS,donot,DONOT
+/content/tester/do not_snow.png,DONOT,DO NOT,DOLLARS,donot,DONOT
+/content/tester/dogs_rain.png,DOGS,DOGS,DOGS,ogs,DOGS
+/content/tester/dogs_snow.png,DOGS,DOGS,DOGS,dogs,DOGS
+/content/tester/drive (2)_rain.png,DRIVE,DRIVE,DRIVE,drive,DRIVE
+/content/tester/drive (2)_snow.png,DRIVE,,DRIVE,drive,DRIVE
+/content/tester/drive_rain.png,DRIVE,,DRIVE,iv,DRIVE
+/content/tester/drive_snow.png,DRIVE,|| DUSTBIN | §,DRIVE,drive,DRIVE
+/content/tester/dustbin_rain.png,DUSTBIN,"[Biterpino
+i DUSTBIN §
+
+- +
+—",DUSTBIN,,DUSTBIN
+/content/tester/dustbin_snow.png,DUSTBIN,,DUSTBIN,dustbin,DUSTBIN
+/content/tester/faculty_rain.png,FACULTY,,FACULTY,faculty,FACULTY
+/content/tester/faculty_snow.png,FACULTY,FACULTY,FACULTY,faculty,FACULTY
+/content/tester/feed_rain.png,FEED,FEED,FEED,the,FEED
+/content/tester/feed_snow.png,FEED,FEED,FEED,feed,FEED
+/content/tester/festivals_rain.png,FESTIVALS,,FESTIVALS,festivals,FESTIVALS
+/content/tester/festivals_snow.png,FESTIVALS,,FESTIVALS,festivals,FESTIVALS
+/content/tester/fire (2)_rain.png,FIRE,,FIRE,ire,FIRE
+/content/tester/fire (2)_snow.png,FIRE,,FIRE,fire,FIRE
+/content/tester/fire_rain.png,LIFEHERE,,FIRE,fire,FIRE
+/content/tester/fire_snow.png,LFIRE,,FIRE,fire,FIRE
+/content/tester/forbidden_rain.png,FORBIDDEN,,FORBIDDEN,orbidden,FORBIDDEN
+/content/tester/forbidden_snow.png,FORBIDDEN,FORBIDDEN,FORBIDDEN,forbidden,FORBIDDEN
+/content/tester/fruit_rain.png,FRUT,,FRUIT,fru,FRUIT
+/content/tester/fruit_snow.png,FRUIT,,FRUIT,ruit,FRUIT
+/content/tester/gauri_rain.png,GAURI,,GIJOE,gauri,GAURI
+/content/tester/gauri_snow.png,GAURI,"< aS
+a
+
+GAURI",GIJOE,auri,GAURI
+/content/tester/here (2)_rain.png,Here,Here,Here,,Here
+/content/tester/here (2)_snow.png,Here,Here,Here,here,Here
+/content/tester/here_rain.png,HERE,HERE,HERE,ere,HERE
+/content/tester/here_snow.png,HERE,HERE,HERE,here,HERE
+/content/tester/higher (2)_rain.png,FIGHER,,FIGHER,gher,HIGHER
+/content/tester/higher (2)_snow.png,HIGHER,HIGHER,HIGHER,higher,HIGHER
+/content/tester/higher_rain.png,HIGHER,,HIGHER,g,HIGHER
+/content/tester/higher_snow.png,HIGHER,,HIGHER,higher,HIGHER
+/content/tester/horn (2)_rain.png,Horen,,Horn,horn,Horn
+/content/tester/horn (2)_snow.png,Horn,,Horn,n,Horn
+/content/tester/horn_rain.png,WATER,lerena&,WATER,r,HORN
+/content/tester/horn_snow.png,HORN,Coys rae,HORN,horn,HORN
+/content/tester/hostel_rain.png,HOSTEL,,HOSTEL,hoste,HOSTEL
+/content/tester/hostel_snow.png,HOSTEL,Tia ENS TN,HOSTEL,hostel,HOSTEL
+/content/tester/iit mandi (2)_rain.png,TURMAANDY,,TURMAANDY,iitman,IITMANDI
+/content/tester/iit mandi (2)_snow.png,ITMANDI,,TITANIC,iitmand,IITMANDI
+/content/tester/iit mandi (3)_rain.png,LITMANDE,,LITMANDE,itmani,IITMANDI
+/content/tester/iit mandi (3)_snow.png,HITMANDE,,HITMANDE,iitaani,IITMANDI
+/content/tester/iit mandi (4)_rain.png,HITMANDI,,HANDY,litmani,IITMANDI
+/content/tester/iit mandi (4)_snow.png,UITMANDI,,UITMANDI,litmani,IITMANDI
+/content/tester/iit mandi (5)_rain.png,BUTMAINDE,"er ap a
+
+Lip he 28 ster",BUTMAINDE,itmandi,IITMANDI
+/content/tester/iit mandi (5)_snow.png,ITTMANDI,ae Ney,ITTIMES,iitman,IITMANDI
+/content/tester/iit mandi_rain.png,HITMANDE,,HITMANDE,itmani,IITMANDI
+/content/tester/iit mandi_snow.png,ITMANDI,,TITANIC,iitmand,IITMANDI
+/content/tester/iit_rain.png,SALES,,SALES,ii,IIT
+/content/tester/iit_snow.png,CAMEL,WAN,CAMEL,iit,IIT
+/content/tester/indian_rain.png,ANDIAN,,ANDYS,,INDIAN
+/content/tester/indian_snow.png,ANDIAN,,ANDYS,indian,INDIAN
+/content/tester/industrial_rain.png,INDUSTRIAL,INDUSTRIAL,INDUSTRIAL,industrial,INDUSTRIAL
+/content/tester/industrial_snow.png,INDUSTRIAL,INDUSTRIAL,INDUSTRIAL,industrial,INDUSTRIAL
+/content/tester/institute_rain.png,INSTITUTE,,INSTITUTE,of,INSTITUTE
+/content/tester/institute_snow.png,INSTITUTE,INSTITUTE,INSTITUTE,institute,INSTITUTE
+/content/tester/is (2)_rain.png,IS,,IS,is,IS
+/content/tester/is (2)_snow.png,IS,,IS,s,IS
+/content/tester/is_rain.png,is,,is,is,is
+/content/tester/is_snow.png,is,,is,s,is
+/content/tester/joyful_rain.png,JOYFUL,JOYE UL,JOYFUL,joyful,JOYFUL
+/content/tester/joyful_snow.png,JOYFUL,JOYFUL,JOYFUL,joyful,JOYFUL
+/content/tester/kund_rain.png,KUND,,KUND,kund,KUND
+/content/tester/kund_snow.png,KUND,,KUND,kund,KUND
+/content/tester/lane (2)_rain.png,LANE,,LANE,lane,LANE
+/content/tester/lane (2)_snow.png,LANE,,LANE,lane,LANE
+/content/tester/lane_rain.png,LAMEL,,LAMEL,lane,LANE
+/content/tester/lane_snow.png,LANET,,LANET,lane,LANE
+/content/tester/limit_rain.png,LIMIT,LIMIT,LIMIT,limit,LIMIT
+/content/tester/limit_snow.png,LIMIT,LIMIT,LIMIT,limit,LIMIT
+/content/tester/management_rain.png,MANAGEMENT,,MANAGEMENT,management,MANAGEMENT
+/content/tester/management_snow.png,MANAGEMENT,""" sal , - > - : . s *
+ee \ |
+on
+. at z ” ait ‘ 3
+7 oe
+- ~ eae oo ee
+in - —
+
+oe",MANAGEMENT,management,MANAGEMENT
+/content/tester/market (2)_rain.png,MARKET,,MARKET,market,MARKET
+/content/tester/market (2)_snow.png,MARKET,MARKET,MARKET,market,MARKET
+/content/tester/market_rain.png,MARKET,,MARKET,arke,MARKET
+/content/tester/market_snow.png,MARKET,,MARKET,market,MARKET
+/content/tester/mess_rain.png,Mess,,Mess,ess,Mess
+/content/tester/mess_snow.png,Mess,,Mess,mess,Mess
+/content/tester/mithai_rain.png,Marlboro,,Marlboro,mithai,mithai
+/content/tester/mithai_snow.png,Mitthat,,Mithai,mithai,mithai
+/content/tester/monal_rain.png,MONAL,,MONAL,monal,MONAL
+/content/tester/monal_snow.png,MONAL,,MONAL,monal,MONAL
+/content/tester/motors (2)_rain.png,MOTORS,,MOTORS,motors,MOTORS
+/content/tester/motors (2)_snow.png,MOTORS,,MOTORS,motors,MOTORS
+/content/tester/motors_rain.png,MOTORS,,MOTORS,otors,MOTORS
+/content/tester/motors_snow.png,MOTORS,"NS
+
+No nn ca",MOTORS,motors,MOTORS
+/content/tester/near_rain.png,NEAR,MAtrr se:,NEAR,,NEAR
+/content/tester/near_snow.png,NEAR,,NEAR,near,NEAR
+/content/tester/night_rain.png,NIGHT,,NIGHT,night,NIGHT
+/content/tester/night_snow.png,NIGHT,,NIGHT,night,NIGHT
+/content/tester/no (2)_rain.png,NO,NO,NO,,NO
+/content/tester/no (2)_snow.png,No,No,No,no,No
+/content/tester/no (3)_rain.png,NO,,NO,,NO
+/content/tester/no (3)_snow.png,No,,No,,No
+/content/tester/no (4)_rain.png,NO,,NO,,NO
+/content/tester/no (4)_snow.png,No,,No,,No
+/content/tester/no (5)_rain.png,NO,,NO,i,NO
+/content/tester/no (5)_snow.png,NO,NO,NO,n,NO
+/content/tester/no (6)_rain.png,NO,,NO,,NO
+/content/tester/no (6)_snow.png,NO,,NO,and,NO
+/content/tester/no_rain.png,NO,,NO,,NO
+/content/tester/no_snow.png,NO,,NO,no,NO
+/content/tester/north_rain.png,NORTH,,NORTH,nort,NORTH
+/content/tester/north_snow.png,NORTH,,NORTH,north,NORTH
+/content/tester/of_rain.png,OF,,OF,of,OF
+/content/tester/of_snow.png,OF,,OF,,OF
+/content/tester/offence_rain.png,Offence,Offence,Offence,offence,Offence
+/content/tester/offence_snow.png,Offence,Offence,Offence,offence,Offence
+/content/tester/our_rain.png,our,Our,our,if,our
+/content/tester/our_snow.png,Our,Our,Our,our,Our
+/content/tester/overtaking_rain.png,Overtaking,Overtakiny,Overtaking,e,Overtaking
+/content/tester/overtaking_snow.png,Overtaking,,Overtaking,overtaking,Overtaking
+/content/tester/parakeet_rain.png,PARAKGET,,PARAKEET,parakeet,PARAKEET
+/content/tester/parakeet_snow.png,PARAKET,,PARAKET,parakeet,PARAKEET
+/content/tester/parking (2)_rain.png,PARKING,,PARKING,arking,PARKING
+/content/tester/parking (2)_snow.png,PARKING,,PARKING,parking,PARKING
+/content/tester/parking (3)_rain.png,PARKING,aA hh,PARKING,parking,PARKING
+/content/tester/parking (3)_snow.png,PARKING,,PARKING,parking,PARKING
+/content/tester/parking_rain.png,PARKING,,PARKING,parking,PARKING
+/content/tester/parking_snow.png,PARKING,,PARKING,parking,PARKING
+/content/tester/permission_rain.png,PERMISSION,i anole,PERMISSION,permission,PERMISSION
+/content/tester/permission_snow.png,PERMISSION,,PERMISSION,permission,PERMISSION
+/content/tester/pine_rain.png,Time,,Time,e,Pine
+/content/tester/pine_snow.png,Pine,,Pine,pine,Pine
+/content/tester/please (3)_rain.png,Please,PLEASE,Please,please,Please
+/content/tester/please (3)_snow.png,Please,PLEASE,Please,please,Please
+/content/tester/please_rain.png,PLEASE,,PLEASE,,PLEASE
+/content/tester/please_snow.png,PLEASE,,PLEASE,please,PLEASE
+/content/tester/plot_rain.png,PLOT,,PLOT,0,PLOT
+/content/tester/plot_snow.png,PLOT,PLOT,PLOT,plot,PLOT
+/content/tester/point_rain.png,POINT,,POINT,point,POINT
+/content/tester/point_snow.png,POINT,,POINT,point,POINT
+/content/tester/ragging_rain.png,RAGGING,,RAGGING,agging,RAGGING
+/content/tester/ragging_snow.png,RAGGING,,RAGGING,ragging,RAGGING
+/content/tester/red_rain.png,RED,,RED,red,RED
+/content/tester/red_snow.png,RED,,RED,red,RED
+/content/tester/responsibility_rain.png,Responsibility,Responsibility,Responsibility,responsibilit,Responsibility
+/content/tester/responsibility_snow.png,Responsibility,,Responsibility,responsibility,Responsibility
+/content/tester/river_rain.png,RIVER,,RIVER,rive,RIVER
+/content/tester/river_snow.png,RIVER,,RIVER,river,RIVER
+/content/tester/roll_rain.png,184251,,184251,for,Roll
+/content/tester/roll_snow.png,Roll,,Roll,roll,Roll
+/content/tester/sai (2)_rain.png,SAI,,SAI,,SAI
+/content/tester/sai (2)_snow.png,SAI,,SAI,,SAI
+/content/tester/sai_rain.png,SAI,,SAI,,SAI
+/content/tester/sai_snow.png,SAI,,SAI,s,SAI
+/content/tester/samosa_rain.png,Sampassa,,Sampassa,samosa,samosa
+/content/tester/samosa_snow.png,Samposa,,Samosa,samosa,samosa
+/content/tester/say_rain.png,SAY,SAY,SAY,,SAY
+/content/tester/say_snow.png,SAY,SAY,SAY,say,SAY
+/content/tester/school (2)_rain.png,SCHOOL,,SCHOOL,sc,SCHOOL
+/content/tester/school (2)_snow.png,SCHOOL,,SCHOOL,school,SCHOOL
+/content/tester/school_rain.png,SCHOOL,,SCHOOL,schoo,SCHOOL
+/content/tester/school_snow.png,SCHOOL,,SCHOOL,school,SCHOOL
+/content/tester/shakes_rain.png,Smevers,,Smeets,shakes,shakes
+/content/tester/shakes_snow.png,Slimikes,,Slimikes,shakes,shakes
+/content/tester/shared_rain.png,Shared,Shared,Shared,shared,Shared
+/content/tester/shared_snow.png,Shared,Shared,Shared,shared,Shared
+/content/tester/slowly (2)_rain.png,SLOWLY,,SLOWLY,slo,SLOWLY
+/content/tester/slowly (2)_snow.png,SLOWLY,,SLOWLY,slowly,SLOWLY
+/content/tester/slowly_rain.png,SLOWLY,,SLOWLY,slowly,SLOWLY
+/content/tester/slowly_snow.png,SLOWLY,,SLOWLY,slowly,SLOWLY
+/content/tester/smoking_rain.png,Smoking,Smoking,Smoking,smoking,Smoking
+/content/tester/smoking_snow.png,Smoking,Smoking,Smoking,smoking,Smoking
+/content/tester/speed_rain.png,SPEED,,SPEED,spee,SPEED
+/content/tester/speed_snow.png,SPEED,,SPEED,speed,SPEED
+/content/tester/spring_rain.png,Signature,,Signature,sprin,spring
+/content/tester/spring_snow.png,Starting,,Starting,spring,spring
+/content/tester/start_rain.png,START,,START,star,START
+/content/tester/start_snow.png,START,,START,start,START
+/content/tester/stop_rain.png,STOP,,STOP,stop,STOP
+/content/tester/stop_snow.png,STOP,,STOP,stop,STOP
+/content/tester/students_rain.png,STUDENTS,STUDENTS,STUDENTS,students,STUDENTS
+/content/tester/students_snow.png,STUDENTS,,STUDENTS,students,STUDENTS
+/content/tester/super (2)_rain.png,SUPER,,SUPER,super,SUPER
+/content/tester/super (2)_snow.png,SUPER,,SUPER,super,SUPER
+/content/tester/super_rain.png,SUPER,,SUPER,supe,SUPER
+/content/tester/super_snow.png,SUPER,,SUPER,super,SUPER
+/content/tester/tandoori naan_rain.png,TARGETEDBY,,TITANIC,tandoori,tandoori
+/content/tester/tandoori naan_snow.png,Transition,,Trac,tandoori,tandoori
+/content/tester/taste (2)_rain.png,TASTE,,TASTE,aste,TASTE
+/content/tester/taste (2)_snow.png,TASTE,,TASTE,taste,TASTE
+/content/tester/taste_rain.png,TASTE,TAS tay,TASTE,a,TASTE
+/content/tester/taste_snow.png,TASTE,TASTE,TASTE,taste,TASTE
+/content/tester/technology_rain.png,TECHNOLOGY,TECHNOLOGY,TECHNOLOGY,nology,TECHNOLOGY
+/content/tester/technology_snow.png,TECHNOLOGY,TECHNOLOGY,TECHNOLOGY,technology,TECHNOLOGY
+/content/tester/teen_rain.png,TEEN,,TEEN,een,TEEN
+/content/tester/teen_snow.png,TEEN,,TEEN,tee,TEEN
+/content/tester/the (2)_rain.png,THE,,THE,,THE
+/content/tester/the (2)_snow.png,THE,,THE,the,THE
+/content/tester/the (3)_rain.png,THE,,THE,,THE
+/content/tester/the (3)_snow.png,THE,,THE,he,THE
+/content/tester/the_rain.png,THE,THE,THE,,THE
+/content/tester/the_snow.png,THE,THE,THE,the,THE
+/content/tester/this_rain.png,THIS,,THIS,,THIS
+/content/tester/this_snow.png,THIS,,THIS,this,THIS
+/content/tester/to (2)_rain.png,TO,,TO,,TO
+/content/tester/to (2)_snow.png,TO,,TO,it,TO
+/content/tester/to_rain.png,TO,,TO,,TO
+/content/tester/to_snow.png,TO,TO,TO,,TO
+/content/tester/traders_rain.png,TRADERS,TRADERS,TRADERS,traders,TRADERS
+/content/tester/traders_snow.png,TRADERS,| TRADERS,TRADERS,traders,TRADERS
+/content/tester/two_rain.png,TWO,,TWO,,TWO
+/content/tester/two_snow.png,TWO,TWO,TWO,two,TWO
+/content/tester/use (2)_rain.png,USE,,USE,,USE
+/content/tester/use (2)_snow.png,USE,,USE,use,USE
+/content/tester/use_rain.png,USE,USE,USE,,USE
+/content/tester/use_snow.png,USE,USE,USE,use,USE
+/content/tester/vigilance (2)_rain.png,vigilance,Vigilance,vigilance,vigilance,vigilance
+/content/tester/vigilance (2)_snow.png,Vigilance,,Vigilance,vigilance,Vigilance
+/content/tester/vigilance_rain.png,Vigilance,Vievance,Vigilance,igilance,Vigilance
+/content/tester/vigilance_snow.png,Vigilance,Vigilance,Vigilance,vigilance,Vigilance
+/content/tester/warning_rain.png,WARNING,,WARNING,arning,WARNING
+/content/tester/warning_snow.png,WARNING,,WARNING,warning,WARNING
+/content/tester/week_rain.png,Week,Week,Week,c,Week
+/content/tester/week_snow.png,Week,Week,Week,week,Week
+/content/tester/wheeler_rain.png,WHEELER,,WHEELER,the,WHEELER
+/content/tester/wheeler_snow.png,WHEELER,,WHEELER,wheeler,WHEELER
+/content/tester/with_rain.png,WAT,,WAT,with,WITH
+/content/tester/with_snow.png,WITH,,WITH,with,WITH
+/content/tester/without_rain.png,WITHOUT,,WITHOUT,without,WITHOUT
+/content/tester/without_snow.png,WITHOUT,,WITHOUT,without,WITHOUT
+/content/tester/yes_rain.png,YES,,YES,the,YES
+/content/tester/yes_snow.png,YES,,YES,e,YES
